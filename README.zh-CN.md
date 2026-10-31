@@ -13,19 +13,25 @@
 | 项目 | 简介 |
 | --- | --- |
 | [scnet-hpc](https://github.com/lql341/scnet-hpc) | 面向 SCNet 集群访问、Slurm 工作流程和海光 DCU 环境的智能体技能。 |
-| [scnet-app](https://github.com/lql341/scnet-app) | 可复用的应用接入脚手架，将 HPC 和 AI4S 应用与 SCNet 计算资源、打包流程及结果验证对接。 |
-| [dsh-scnet](https://github.com/lql341/dsh-scnet) | 为 DeepSeek Harness 提供 SCNet 集成。 |
+| [scnet-app](https://github.com/lql341/scnet-app) | 将 HPC、AI4S 和科学软件接入 SCNet 的元技能，生成可安装的应用技能、集群运行包及验证证据。 |
+| [dsh-scnet](https://github.com/lql341/dsh-scnet) | 面向 DeepSeek Harness 的社区 SCNet 工具包，提供 SSH/OpenAPI 接入、Slurm 任务管理、文件操作和 Notebook 资源发现。 |
 | [deepseek-harness-linux-desktop](https://github.com/lql341/deepseek-harness-linux-desktop) | DeepSeek Harness 的非官方 Linux x64 桌面移植补丁集，包含 Debian 打包和平台集成。 |
 | [scnet-ocrdrop](https://github.com/lql341/scnet-ocrdrop) | 基于 Slurm 调度的文档解析队列，支持可插拔的 OCR 后端。 |
 | [scientific-dcu-porting](https://github.com/lql341/scientific-dcu-porting) | 将 CFD/PDE 及科学计算任务移植到海光 DCU/DTK/HIP 的技能与工程实践指南。 |
+
+## 从哪里开始
+
+- **操作集群、管理任务：** [scnet-hpc](https://github.com/lql341/scnet-hpc)。
+- **适配自己的科学应用：** [scnet-app](https://github.com/lql341/scnet-app)。
+- **在 DeepSeek Harness 中使用 SCNet：** [dsh-scnet](https://github.com/lql341/dsh-scnet)。
 
 ## SCNet 工具体系
 
 **集群基础设施 → 应用接入 → 任务验证**
 
 [scnet-hpc](https://github.com/lql341/scnet-hpc) 提供集群基础能力。
-[scnet-app](https://github.com/lql341/scnet-app) 在此基础上搭建应用工作流程。
-[scnet-hashcat](https://github.com/lql341/scnet-hashcat) 是参考应用，涵盖 Slurm 任务编排、DCU 执行、打包及结果验证。
+[scnet-app](https://github.com/lql341/scnet-app) 在此基础上编写应用技能，并规范打包和验证流程。
+[scnet-hashcat](https://github.com/lql341/scnet-hashcat) 是 Slurm 任务编排、DCU 执行、打包及结果验证的工程示例，用于演示应用接入流程。
 
 相关工具：
 

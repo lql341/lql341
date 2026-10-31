@@ -13,19 +13,25 @@ Current focus: **SCNet, Slurm, Hygon DCU/HIP, and developer tools.**
 | Project | What it does |
 | --- | --- |
 | [scnet-hpc](https://github.com/lql341/scnet-hpc) | Agent skill for SCNet cluster access, Slurm workflows, and Hygon DCU environments. |
-| [scnet-app](https://github.com/lql341/scnet-app) | A reusable scaffold for integrating HPC and AI4S applications with SCNet resources, packaging, and result verification. |
-| [dsh-scnet](https://github.com/lql341/dsh-scnet) | SCNet integration for DeepSeek Harness. |
+| [scnet-app](https://github.com/lql341/scnet-app) | A meta-skill for adapting HPC, AI4S, and scientific applications to SCNet, producing installable application skills, cluster runtime packages, and verification evidence. |
+| [dsh-scnet](https://github.com/lql341/dsh-scnet) | A community SCNet bundle for DeepSeek Harness, providing SSH/OpenAPI access, Slurm job management, file operations, and Notebook resource discovery. |
 | [deepseek-harness-linux-desktop](https://github.com/lql341/deepseek-harness-linux-desktop) | Unofficial Linux x64 desktop port patch set for DeepSeek Harness, with Debian packaging and platform integration. |
 | [scnet-ocrdrop](https://github.com/lql341/scnet-ocrdrop) | A Slurm-native document parsing queue with pluggable OCR backends. |
 | [scientific-dcu-porting](https://github.com/lql341/scientific-dcu-porting) | A skill and engineering playbook for porting CFD/PDE and scientific computing workloads to Hygon DCU/DTK/HIP. |
+
+## Where to Start
+
+- **Operate a cluster or manage jobs:** [scnet-hpc](https://github.com/lql341/scnet-hpc).
+- **Adapt your own scientific application:** [scnet-app](https://github.com/lql341/scnet-app).
+- **Use SCNet from DeepSeek Harness:** [dsh-scnet](https://github.com/lql341/dsh-scnet).
 
 ## SCNet Ecosystem
 
 **Cluster infrastructure → application integration → workload verification**
 
 [scnet-hpc](https://github.com/lql341/scnet-hpc) provides the cluster foundation.
-[scnet-app](https://github.com/lql341/scnet-app) builds on it to scaffold application workflows.
-[scnet-hashcat](https://github.com/lql341/scnet-hashcat) is a reference application for Slurm orchestration, DCU execution, packaging, and result verification.
+[scnet-app](https://github.com/lql341/scnet-app) builds on it to author application skills and standardize packaging and verification.
+[scnet-hashcat](https://github.com/lql341/scnet-hashcat) is an engineering example of Slurm orchestration, DCU execution, packaging, and result verification; its role here is to demonstrate the integration workflow.
 
 Related tools:
 
