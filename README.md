@@ -4,7 +4,7 @@
 
 I work on **AI Infra**, building infrastructure for large-scale LLM inference, and I build tools for HPC and scientific computing, connecting AI agents with real cluster workflows.
 
-Current focus: **LLM inference infrastructure, SCNet, Slurm, Hygon DCU/HIP, and developer tools.**
+Current focus: **LLM inference infrastructure, HPC clusters, Slurm, Hygon DCU/HIP, and developer tools.**
 
 [Personal site](https://lql341.github.io) · [Engineering portfolio](https://github.com/lql341/lql341.github.io)
 
@@ -12,9 +12,9 @@ Current focus: **LLM inference infrastructure, SCNet, Slurm, Hygon DCU/HIP, and 
 
 | Project | What it does |
 | --- | --- |
-| [scnet-hpc](https://github.com/lql341/scnet-hpc) | Agent skill for SCNet cluster access, Slurm workflows, and Hygon DCU environments. |
-| [scnet-app](https://github.com/lql341/scnet-app) | A meta-skill for adapting HPC, AI4S, and scientific applications to SCNet, producing installable application skills, cluster runtime packages, and verification evidence. |
-| [dsh-scnet](https://github.com/lql341/dsh-scnet) | A community SCNet bundle for DeepSeek Harness, providing SSH/OpenAPI access, Slurm job management, file operations, and Notebook resource discovery. |
+| [scnet-hpc](https://github.com/lql341/scnet-hpc) | Agent skill for HPC cluster access, Slurm workflows, and Hygon DCU environments. |
+| [scnet-app](https://github.com/lql341/scnet-app) | A meta-skill for adapting AI4S and scientific applications to HPC clusters, producing installable application skills, cluster runtime packages, and verification evidence. |
+| [dsh-scnet](https://github.com/lql341/dsh-scnet) | A community HPC bundle for DeepSeek Harness, providing SSH/OpenAPI access, Slurm job management, file operations, and Notebook resource discovery. |
 | [deepseek-harness-linux-desktop](https://github.com/lql341/deepseek-harness-linux-desktop) | Unofficial Linux x64 desktop port patch set for DeepSeek Harness, with Debian packaging and platform integration. |
 | [scnet-ocrdrop](https://github.com/lql341/scnet-ocrdrop) | A Slurm-native document parsing queue with pluggable OCR backends. |
 | [scientific-dcu-porting](https://github.com/lql341/scientific-dcu-porting) | A skill and engineering playbook for porting CFD/PDE and scientific computing workloads to Hygon DCU/DTK/HIP. |
@@ -23,9 +23,9 @@ Current focus: **LLM inference infrastructure, SCNet, Slurm, Hygon DCU/HIP, and 
 
 - **Operate a cluster or manage jobs:** [scnet-hpc](https://github.com/lql341/scnet-hpc).
 - **Adapt your own scientific application:** [scnet-app](https://github.com/lql341/scnet-app).
-- **Use SCNet from DeepSeek Harness:** [dsh-scnet](https://github.com/lql341/dsh-scnet).
+- **Use HPC clusters from DeepSeek Harness:** [dsh-scnet](https://github.com/lql341/dsh-scnet).
 
-## SCNet Ecosystem
+## HPC Ecosystem
 
 **Cluster infrastructure → application integration → workload verification**
 
@@ -35,8 +35,8 @@ Current focus: **LLM inference infrastructure, SCNet, Slurm, Hygon DCU/HIP, and 
 
 Related tools:
 
-- [scnet-aichat](https://github.com/lql341/scnet-aichat) — An SSH/OpenAPI, Slurm-backed AI chat client for SCNet HPC.
-- [codex-scnet-hpc](https://github.com/lql341/codex-scnet-hpc) — A Codex skill-only plugin for SCNet HPC workflows.
+- [scnet-aichat](https://github.com/lql341/scnet-aichat) — An SSH/OpenAPI, Slurm-backed AI chat client for HPC clusters.
+- [codex-scnet-hpc](https://github.com/lql341/codex-scnet-hpc) — A Codex skill-only plugin for HPC workflows.
 
 ## AI Infra and LLM Inference
 
