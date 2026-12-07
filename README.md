@@ -2,9 +2,9 @@
 
 # Hi, I'm Dr. Marshall 👋
 
-I build tools for HPC and scientific computing, connecting AI agents with real cluster workflows.
+I work on **AI Infra at Zhipu AI (Z.ai)**, building infrastructure for large-scale LLM inference, and I build tools for HPC and scientific computing, connecting AI agents with real cluster workflows.
 
-Current focus: **SCNet, Slurm, Hygon DCU/HIP, and developer tools.**
+Current focus: **LLM inference infrastructure, SCNet, Slurm, Hygon DCU/HIP, and developer tools.**
 
 [Personal site](https://lql341.github.io) · [Engineering portfolio](https://github.com/lql341/lql341.github.io)
 
@@ -37,6 +37,11 @@ Related tools:
 
 - [scnet-aichat](https://github.com/lql341/scnet-aichat) — An SSH/OpenAPI, Slurm-backed AI chat client for SCNet HPC.
 - [codex-scnet-hpc](https://github.com/lql341/codex-scnet-hpc) — A Codex skill-only plugin for SCNet HPC workflows.
+
+## AI Infra and LLM Inference
+
+- [DeepInfer](https://github.com/lql341/DeepInfer) — My fork of DeepInfer, a high-performance, large-scale inference framework for DeepSeek models.
+- [dcu-model-test](https://github.com/lql341/dcu-model-test) — Adaptation matrix for large-model inference on domestic DCUs (BW1000 / K100-AI): 21 entries across models, cards, frameworks, and precisions, with one-command reproduction, 6-tier benchmarks, and 63 documented pitfalls.
 
 ## Developer Tools
 

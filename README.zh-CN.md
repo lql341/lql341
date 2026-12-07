@@ -2,9 +2,9 @@
 
 # 你好，我是 Dr. Marshall 👋
 
-我开发面向高性能计算（HPC）和科学计算的工具，让 AI 智能体接入实际的集群工作流程。
+我现在在智谱（Zhipu AI / Z.ai）从事 AI Infra 工作，构建大规模 LLM 推理基础设施；同时开发面向高性能计算（HPC）和科学计算的工具，让 AI 智能体接入实际的集群工作流程。
 
-目前关注：**SCNet、Slurm、海光 DCU/HIP，以及开发者工具。**
+目前关注：**大模型推理基础设施、SCNet、Slurm、海光 DCU/HIP，以及开发者工具。**
 
 [个人网站](https://lql341.github.io) · [工程作品与技术报告](https://github.com/lql341/lql341.github.io)
 
@@ -37,6 +37,11 @@
 
 - [scnet-aichat](https://github.com/lql341/scnet-aichat) — 通过 SSH/OpenAPI 接入 SCNet HPC、由 Slurm 调度支持的 AI 对话客户端。
 - [codex-scnet-hpc](https://github.com/lql341/codex-scnet-hpc) — 面向 SCNet HPC 工作流程、仅包含技能的 Codex 插件。
+
+## AI Infra 与大模型推理
+
+- [DeepInfer](https://github.com/lql341/DeepInfer) — 我维护的 DeepInfer Fork，面向 DeepSeek 模型的高性能大规模推理框架。
+- [dcu-model-test](https://github.com/lql341/dcu-model-test) — 国产 DCU（BW1000 / K100-AI）大模型推理适配总仓：21 条目 × 模型/卡型/框架/精度，含一键复现、6 档基准、63 条踩坑与官方产物。
 
 ## 开发者工具
 
