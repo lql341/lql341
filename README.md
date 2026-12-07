@@ -2,7 +2,7 @@
 
 # Hi, I'm Dr. Marshall 👋
 
-I work on **AI Infra at Zhipu AI (Z.ai)**, building infrastructure for large-scale LLM inference, and I build tools for HPC and scientific computing, connecting AI agents with real cluster workflows.
+I work on **AI Infra**, building infrastructure for large-scale LLM inference, and I build tools for HPC and scientific computing, connecting AI agents with real cluster workflows.
 
 Current focus: **LLM inference infrastructure, SCNet, Slurm, Hygon DCU/HIP, and developer tools.**
 
